@@ -13,4 +13,5 @@ Centre of panel logo 3073 (3123)  375 (on panel 3673 373 - should be 393)
 
 NB: () = Move everything up 50mil (thonkiconn vs erthenvar jacks) 
 
+Cassette head angle = 180 
 
